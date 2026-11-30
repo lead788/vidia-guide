@@ -137,6 +137,16 @@ curl -X POST -H "Authorization: Bearer $VIDIA_API_KEY" -H "Content-Type: applica
 - 문서마다 표기가 다른 값(견적 유효 시간 10분/30분, 포인트 유효기간)은 해당 문서에 그 사실을 적어 두었습니다.
 - 이 저장소는 서비스의 이용약관·정책을 대체하지 않습니다.
 
+## 화면으로 보기
+
+![글로 영상 만들 때 입력하는 항목](images/text-to-video-vidia-input-guide-01.png)
+
+![비디아 요금 화면 읽는 방법](images/review-vidia-pricing-page-reading-01.png)
+
+![영상 수정·재제작 순서](images/review-vidia-help-revise-redo-01.png)
+
+![통합 검색 화면 사용 방법](images/review-vidia-integrated-search-01.png)
+
 ## 키워드
 
 비디아, VIDIA, AI 영상 제작, AI 영상 만들기, AI 영상 제작 서비스, AI 동영상 생성기, 텍스트로 영상 만들기, 글로 영상 만들기, 유튜브 숏츠 자동 제작, 유튜브 영상 벤치마킹, 롱폼 영상 자동화, 자동 자막 영상, AI 나레이션, AI 영상 수정 방법, AI 영상 제작 비용, 비디아 API, 비디아 MCP, 영상 제작 API, AI 영상 생성 API, 영상 생성 MCP 서버, vidia-api, vidia-mcp, 포인트 충전, 영상 마켓
