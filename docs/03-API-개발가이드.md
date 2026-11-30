@@ -4,6 +4,8 @@
 
 관련 문서: [README](../README.md) · [03-1 견적과 제작 시작](03-1-견적과-제작-시작.md) · [03-2 진행 조회·멈춘 제작·결과물](03-2-진행-조회와-결과물.md) · [03-3 자료실·웹훅·다운로드](03-3-자료실-웹훅-다운로드.md) · [03-4 설계도·상담·초안·기타](03-4-설계도와-회원-기능.md) · [03-5 오류 코드·한도·JSON 샘플](03-5-오류-코드와-한도.md) · [04 연동 가이드](04-연동-가이드.md)
 
+![비디아 AI 영상 제작 흐름 (5)](../images/ai-video-making-service-vidia-guide-05.png)
+
 ## 문서 구성
 
 | 문서 | 내용 |
@@ -14,6 +16,8 @@
 | [03-3](03-3-자료실-웹훅-다운로드.md) | 자료실 업로드, 웹훅과 서명 확인, 다운로드 링크 |
 | [03-4](03-4-설계도와-회원-기능.md) | 상담, 설계도·대표 장면, 초안, 검색·마켓·알림·정산 등 |
 | [03-5](03-5-오류-코드와-한도.md) | 오류 형식·코드, 한도, 응답 JSON 샘플 |
+
+![글로 영상 만들 때 입력 항목 (5)](../images/text-to-video-vidia-input-guide-05.png)
 
 ## 기본 정보
 
@@ -45,6 +49,8 @@
 - 일부 엔드포인트는 명세에 "run(실제 키)" 로 적혀 있어 시험용 키로는 쓸 수 없습니다(썸네일·쇼케이스·휴지통·자료실 관리 등).
 
 키 값은 코드·문서·대화·로그에 적지 말고 환경 변수(`VIDIA_API_KEY`)나 비밀 저장소에 두세요. 자세한 주의점은 [04 연동 가이드](04-연동-가이드.md)에 있습니다.
+
+![비디아 요금 화면 읽는 방법 (4)](../images/review-vidia-pricing-page-reading-04.png)
 
 ## 권장 흐름
 
@@ -140,6 +146,8 @@ GET  <files 응답의 url>            다운로드(받을 때도 Authorization �
 | 68 | GET | `/runs/counts` | 내 영상 상태별 개수 | read | `vidia_run_counts` |
 | 69 | GET | `/runs/{id}/scene-price` | 확인이 필요한 장면 단가 조회 | read | `vidia_get_scene_price` |
 | 70 | POST | `/runs/{id}/scene-price/approve` | 변경 장면 단가 승인 | run | `vidia_accept_scene_price` |
+
+![비디아 이용 전 확인 사항 (5)](../images/vidia-review-check-before-use-05.png)
 
 ## 영역별 상세
 
