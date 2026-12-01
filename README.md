@@ -137,6 +137,10 @@ curl -X POST -H "Authorization: Bearer $VIDIA_API_KEY" -H "Content-Type: applica
 - 문서마다 표기가 다른 값(견적 유효 시간 10분/30분, 포인트 유효기간)은 해당 문서에 그 사실을 적어 두었습니다.
 - 이 저장소는 서비스의 이용약관·정책을 대체하지 않습니다.
 
+## 활용 글 모음
+
+기능별 사용 순서와 연동 방법을 풀어 쓴 글 74편은 [posts 목록](posts/README.md)에서 볼 수 있습니다.
+
 ## 화면으로 보기
 
 ![글로 영상 만들 때 입력하는 항목](images/text-to-video-vidia-input-guide-01.png)
